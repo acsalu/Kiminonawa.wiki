@@ -1,2 +1,3 @@
 * Chinese Taipei
-* Province of China
+* Taiwan, Province of China
+* Taiwan, China
