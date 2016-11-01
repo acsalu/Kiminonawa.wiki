@@ -1,0 +1,1 @@
+* http://reports.weforum.org/global-competitiveness-report-2015-2016/competitiveness-rankings/
