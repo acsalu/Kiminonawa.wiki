@@ -4,3 +4,5 @@
 * https://www.transnational-dispute-management.com/legal-and-regulatory-countries.asp 
 * http://public-dns.info/ 
 * http://unstats.un.org/unsd/tradekb/Knowledgebase/Taiwan-Province-of-China-Trade-data
+* https://bossrevolution.com/en-us/country/taiwan/international-calling
+* https://data.humdata.org/group/twn
